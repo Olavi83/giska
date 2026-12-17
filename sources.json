@@ -54,7 +54,8 @@
     },
     {
       "name": "Ruskeasuon liikuntapuisto / Voimailusali",
-      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41767"
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41767",
+      "allowMissingHours": true
     },
     {
       "name": "Töölön kisahalli / Kuntosali",
@@ -66,7 +67,8 @@
     },
     {
       "name": "Uimastadion / Kuntosali",
-      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41062"
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41062",
+      "allowMissingHours": true
     }
   ],
   "ice": [

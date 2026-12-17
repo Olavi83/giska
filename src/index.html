@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Helsingin kaupungin liikuntapaikkojen aukioloajat</title>
+    <meta
+      name="description"
+      content="Tarkista kuntosalien, tekojäiden ja uimahallien aukioloajat."
+    >
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <header class="page-header">
+        <h1>Helsingin kaupungin liikuntapaikkojen aukioloajat</h1>
+        <p id="updated-at" class="updated-at" aria-live="polite"></p>
+      </header>
+
+      <p id="status" class="status" role="status" aria-live="polite">
+        Ladataan aukioloaikoja…
+      </p>
+
+      <div class="venue-grid">
+        <section class="venue-card" aria-labelledby="gym-title">
+          <h2 id="gym-title">Kuntosalit</h2>
+          <label for="gym-select">Valitse kuntosali</label>
+          <select id="gym-select" disabled></select>
+          <article id="gym-output" class="venue-output" hidden>
+            <h3 class="venue-name"></h3>
+            <pre class="opening-hours"></pre>
+            <a class="source-link" target="_blank" rel="noopener noreferrer">
+              Avaa lähdesivu
+            </a>
+          </article>
+        </section>
+
+        <section class="venue-card" aria-labelledby="ice-title">
+          <h2 id="ice-title">Tekojäät</h2>
+          <label for="ice-select">Valitse tekojäärata</label>
+          <select id="ice-select" disabled></select>
+          <article id="ice-output" class="venue-output" hidden>
+            <h3 class="venue-name"></h3>
+            <pre class="opening-hours"></pre>
+            <a class="source-link" target="_blank" rel="noopener noreferrer">
+              Avaa lähdesivu
+            </a>
+          </article>
+        </section>
+
+        <section class="venue-card" aria-labelledby="swim-title">
+          <h2 id="swim-title">Uimahallit</h2>
+          <label for="swim-select">Valitse uimahalli</label>
+          <select id="swim-select" disabled></select>
+          <article id="swim-output" class="venue-output" hidden>
+            <h3 class="venue-name"></h3>
+            <pre class="opening-hours"></pre>
+            <a class="source-link" target="_blank" rel="noopener noreferrer">
+              Avaa lähdesivu
+            </a>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
