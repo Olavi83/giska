@@ -1,6 +1,6 @@
 # Giska
 
-A static web page for comparing opening-hours text from local gyms, ice rinks,
+A static web page for comparing opening-hours text from local Helsinki city gyms, ice rinks,
 and swimming halls.
 
 The source pages contain human-edited opening-hours text in different formats.
