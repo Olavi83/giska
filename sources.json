@@ -1,0 +1,137 @@
+{
+  "gym": [
+    {
+      "name": "Itäkeskuksen uimahalli / Kuntosali 1",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40759"
+    },
+    {
+      "name": "Itäkeskuksen uimahalli / Kuntosali 2",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:75404"
+    },
+    {
+      "name": "Jakomäen uimahalli / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41536"
+    },
+    {
+      "name": "Kontulan kuntokellari / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41318"
+    },
+    {
+      "name": "Kontulan kuntokellari / Voimailusali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40260"
+    },
+    {
+      "name": "Latokartanon liikuntahalli / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:39923"
+    },
+    {
+      "name": "Liikuntamylly / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41540"
+    },
+    {
+      "name": "Liikuntamylly / Voimailualue",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41083"
+    },
+    {
+      "name": "Maunulan liikuntahalli / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40075"
+    },
+    {
+      "name": "Oulunkylän liikuntapuisto / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40259"
+    },
+    {
+      "name": "Pirkkolan liikuntapuisto / Kenttien kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41211"
+    },
+    {
+      "name": "Pirkkolan liikuntapuisto / Kenttien voimailusali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41909"
+    },
+    {
+      "name": "Pirkkolan liikuntapuisto / Uimahallin kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:45900"
+    },
+    {
+      "name": "Ruskeasuon liikuntapuisto / Voimailusali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41767"
+    },
+    {
+      "name": "Töölön kisahalli / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40619"
+    },
+    {
+      "name": "Töölön kisahalli / Kuntosali- ja voimailualue",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:50040"
+    },
+    {
+      "name": "Uimastadion / Kuntosali",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41062"
+    }
+  ],
+  "ice": [
+    {
+      "name": "Brahenkenttä / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41549"
+    },
+    {
+      "name": "Johanneksenkenttä / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41038"
+    },
+    {
+      "name": "Jätkäsaaren liikuntapuisto / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:61464"
+    },
+    {
+      "name": "Kontulan liikuntapuisto / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40725"
+    },
+    {
+      "name": "Käpylän liikuntapuisto / Tekojääkaukalo",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41770"
+    },
+    {
+      "name": "Käpylän liikuntapuisto / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41770"
+    },
+    {
+      "name": "Laajasalon liikuntapuisto / Tekojääkenttä",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40421"
+    },
+    {
+      "name": "Lassilan liikuntapuisto / Tekojääkaukalo",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40493"
+    },
+    {
+      "name": "Lauttasaaren liikuntapuisto / Tekojääkaukalo",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:42249"
+    },
+    {
+      "name": "Oulunkylän tekojääkenttä ",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:78564"
+    },
+    {
+      "name": "Pukinmäen liikuntapuisto / Tekojääkaukalo",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40402"
+    }
+  ],
+  "swim": [
+    {
+      "name": "Itäkeskuksen uimahalli",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41835"
+    },
+    {
+      "name": "Jakomäen uimahalli",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40838"
+    },
+    {
+      "name": "Pirkkolan liikuntapuisto / Uimahalli",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:40774"
+    },
+    {
+      "name": "Yrjönkadun uimahalli",
+      "url": "https://liikunta.hel.fi/fi/paikat/tprek:41102"
+    }
+  ]
+
+}
