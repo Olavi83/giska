@@ -14,6 +14,9 @@ Giska deliberately preserves that text instead of interpreting it.
 - Multiple opening-hours connections are joined in source order.
 - The generated `dist/data/venues.json` contains the original text verbatim.
 - The browser loads that JSON and provides one dropdown for each category.
+- URL parameters can select the initial venues:
+  `?gym=tprek:40259&ice=tprek:41549&swim=tprek:41835`.
+- Changing a dropdown updates its URL parameter, making the selection shareable.
 - A GitHub Actions workflow rebuilds and deploys the static site daily.
 
 If a source page cannot be fetched or its opening-hours structure changes,

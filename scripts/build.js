@@ -106,6 +106,10 @@ async function copyStaticFiles(destination) {
     path.join(destination, "app.js"),
   );
   await copyFile(
+    path.join(sourceDirectory, "selection.js"),
+    path.join(destination, "selection.js"),
+  );
+  await copyFile(
     path.join(sourceDirectory, "styles.css"),
     path.join(destination, "styles.css"),
   );

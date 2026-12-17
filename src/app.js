@@ -1,7 +1,11 @@
+import { getInitialVenue, getVenueById } from "./selection.js";
+
 const categories = ["gym", "ice", "swim"];
 
-function getVenueByKey(data, category, key) {
-  return data.venues[category].find((venue) => venue.key === key);
+function syncAddressBar(category, id) {
+  const url = new URL(window.location.href);
+  url.searchParams.set(category, id);
+  window.history.replaceState(null, "", url.href);
 }
 
 function renderVenue(category, venue) {
@@ -23,15 +27,19 @@ function populateSelect(category, venues) {
 
   for (const venue of venues) {
     const option = document.createElement("option");
-    option.value = venue.key;
+    option.value = venue.id;
     option.textContent = venue.name;
     select.append(option);
   }
 
   select.disabled = false;
   select.addEventListener("change", () => {
-    const venue = getVenueByKey(window.giskaData, category, select.value);
+    const venue = getVenueById(
+      window.giskaData.venues[category],
+      select.value,
+    );
     renderVenue(category, venue);
+    syncAddressBar(category, venue.id);
   });
 }
 
@@ -66,7 +74,13 @@ async function initialize() {
     for (const category of categories) {
       const venues = data.venues[category];
       populateSelect(category, venues);
-      renderVenue(category, venues[0]);
+      const initialVenue = getInitialVenue(
+        venues,
+        window.location.search,
+        category,
+      );
+      renderVenue(category, initialVenue);
+      syncAddressBar(category, initialVenue.id);
     }
 
     const updatedAt = formatUpdatedAt(data.updatedAt);
