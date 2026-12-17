@@ -79,6 +79,7 @@ async function initialize() {
         window.location.search,
         category,
       );
+      document.querySelector(`#${category}-select`).value = initialVenue.id;
       renderVenue(category, initialVenue);
       syncAddressBar(category, initialVenue.id);
     }
