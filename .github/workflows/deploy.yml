@@ -5,7 +5,8 @@ on:
     branches:
       - master
   schedule:
-    - cron: "00 15 * * *"
+    - cron: "15 15 * * *"
+      timezone: Europe/Helsinki
   workflow_dispatch:
 
 permissions:
